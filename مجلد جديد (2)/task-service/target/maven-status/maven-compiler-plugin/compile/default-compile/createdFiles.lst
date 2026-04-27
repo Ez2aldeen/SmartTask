@@ -1,0 +1,3 @@
+com\smarttask\task_service\TaskServiceApplication.class
+com\smarttask\task_service\TaskController.class
+com\smarttask\task_service\TaskService.class
